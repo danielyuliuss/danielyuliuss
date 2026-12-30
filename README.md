@@ -60,4 +60,5 @@
 
 ![visitors](https://vbr.nathanchung.dev/badge?page_id=danielyuliuss.danielyuliuss&color=00cf00)
 [![Years Badge](https://badges.pufler.dev/years/danielyuliuss)]
+[![Commits Badge](https://badges.pufler.dev/commits/monthly/danielyuliuss)]
 
