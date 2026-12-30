@@ -59,5 +59,5 @@
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/daniel-yulius-s-4bb22417a/)
 
 ![visitors](https://vbr.nathanchung.dev/badge?page_id=danielyuliuss.danielyuliuss&color=00cf00)
-[![Years Badge](https://badges.pufler.dev/years/danielyuliuss)](https://badges.pufler.dev)
+[![Years Badge](https://badges.pufler.dev/years/danielyuliuss)]
 
