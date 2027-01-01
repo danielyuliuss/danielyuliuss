@@ -1,3 +1,7 @@
+# Hi, I'm Daniel Yulius Soetjipto 👋
+
+Software Engineer focused on backend development and business applications.
+
 ## Programming Language (Primary)
 [![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?&logo=go&logoColor=white)](#)
 [![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?logo=kotlin&logoColor=white)](#)
