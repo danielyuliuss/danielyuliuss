@@ -4,8 +4,6 @@ Software Engineer focused on backend development and business applications.
 
 I have experience building and maintaining business applications, including POS, inventory, booking, and HRMS systems. My work involves backend development, REST API integration, database management, and Linux-based deployment.
 
-Currently expanding my backend development skills with Go.
-
 ## Backend
 [![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?&logo=go&logoColor=white)](#)
 [![PHP](https://img.shields.io/badge/php-%23777BB4.svg?&logo=php&logoColor=white)](#)
